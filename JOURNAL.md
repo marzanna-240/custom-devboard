@@ -26,3 +26,23 @@ I had to create new footprints for the ESP32 and CP2102 since the ones I was usi
 
 **Total time spent: 3h 39m**
 
+## 30/11/2026 <Entry no.2>
+
+After taking a bit of a break, I'm back with another update to the project.
+Ive made minor updates to the schematic, like changing the male pinheaders to 2 1x16 pins instead of two differently sized headers. I believe this gives the devboard a way better look, since they are now equal.
+Ive also removed the 2 0ohm resistors between the TX and RX lines since I didn't really see a purpose in having them, since that was just borrowed from the ESP32 documents. Ive also renamed the BOOT and RESET buttons to their accurate labels, since before they were just SW1 and SW2.
+
+<img width="1198" height="826" alt="image" src="https://github.com/user-attachments/assets/19704eb8-b8b1-4e8b-aabd-34887ebbb471" />
+
+Next, I finally started working on (and finished) the PCB layout. Below are the images for the PCB layout and 3d view.
+Coming up with what shape I wanted it to be took me a little while, but eventually I figured out the layout that I think works the best. In the center I have the LED matrix as the main focus of the devboard, with the header pins to the sides and their appropriate pin names on the silkscreen besides them. To be honest, it was actually pretty difficult to get everything onto the board with the massive matrix taking up most of the space, I had to work around it constantly to get my traces in the right places. However, it did end up working out and I am actually really proud of how this board has turned out. I could probably have used smaller sized SMDs, but the goal here was to ensure I could hand-solder them if I had to. I added a little cute drawing and finally decided on a name for it lol, I always liked when circuit boards had small drawings on them so I wanted to incorporate it here since its just a little bit of added flair that I think personalises the board a lot more.
+Thats about it for this journal! Next I'll be working out the BOM and submitting this so that I can get it reviewed.
+
+<img width="380" height="778" alt="image" src="https://github.com/user-attachments/assets/d39d22f0-4bb0-4c7b-9050-d43c9ba9a495" />
+
+<img width="476" height="856" alt="image" src="https://github.com/user-attachments/assets/0cd1cd72-77a9-45a3-8e81-cf2a7b939433" />
+
+<img width="352" height="662" alt="image" src="https://github.com/user-attachments/assets/825a7c7b-0b7d-402b-8063-13f7652df25c" />
+
+**Total Time Spent: 4h 30m**
+
