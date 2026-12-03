@@ -1,7 +1,7 @@
 ---
 title: "Custom Devboard"
 github: "https://github.com/marzanna-240/custom-devboard"
-description: "A custom devboard using the ESP32-S3-WROOM-2 Microcontroller."
+description: "An ESP-32-S3-WROOM-2 Devboard with an 8x6 Charlieplexed red LED matrix and USB-C port with UART."
 created_at: "25/11/2026"
 total_time: "11h 12m"
 ---
