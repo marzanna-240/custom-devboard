@@ -1,10 +1,12 @@
 ---
-title: "Custom Devboard"
-github: "https://github.com/marzanna-240/custom-devboard"
-description: "An ESP-32-S3-WROOM-2 Devboard with an 8x6 Charlieplexed red LED matrix and USB-C port with UART."
-created_at: "25/11/2026"
+title: "Kitboard-1"
+github: "https://github.com/marzanna-240/kitboard-1"
+description: "A custom devboard using an ESP32 S3 WROOM 2 with a charlieplexed LED Matrix."
+created_at: "2026-11-26"
 total_time: "11h 12m"
 ---
+
+# November 29, 2026: started laying out the schematic
 
 ## 26/11/2026: <Entry no.0>
 
@@ -17,8 +19,8 @@ So far I've got the USB receptacle, LDO regulator, LED matrix and decoupling cap
 
 **Total time spent: 2h**
 
+
 # November 29, 2026: Finished laying out the schematic
-<!-- fabricate:entry 4229 -->
 
 ## 27/11/2026: <Entry no.1>
 
@@ -27,24 +29,10 @@ I had to create new footprints for the ESP32 and CP2102 since the ones I was usi
 
 ![](https://fabricate.hackclub-assets.com/6504f8600b5e8a66cf5df90bd18721caf98dabe6c044838d280caae2af1b7bbc/image-png/image.png)
 
-**Total time spent: 3h 30m**
+**Total time spent: 3h 39m**
 
-# November 29, 2026 (entry 2): started laying out the schematic
-<!-- fabricate:entry 4228 -->
-
-## 26/11/2026: <Entry no.0>
-
-First journal entry!
-I based the idea of this project off of the Arduino Uno Q, since I really liked the look of the charlieplexed LED matrix that the board uses. 
-A lot of the time spent here was doing research from the Arduino and ESP32 datasheets, since I'm still figuring out which components are needed.
-So far I've got the USB receptacle, LDO regulator, LED matrix and decoupling capacitors set up. Next I'll be figuring out the boot and reset buttons for the microcontroller since I don't really know how it works for the ESP32 yet. 
-
-![](https://fabricate.hackclub-assets.com/afbceeb56440b45354cbc3920519cd57d59b6fdb91d9bbed188734f1ec2f70bf/image-png/image.png)
-
-**Total time spent: 2h**
 
 # November 30, 2026: Updates to schematic + pcb layout
-<!-- fabricate:entry 4252 -->
 
 ## 30/11/2026 <Entry no.2>
 
@@ -64,10 +52,12 @@ Thats about it for this journal! Next I'll be working out the BOM and submitting
 
 ![](https://fabricate.hackclub-assets.com/0e040b869d9f0724b68a9ba55ea96aaf757032a9f7f5aaf5b58ce66328b72327/image-png/image.png)
 
-**Total time spent: 4h 30m**
+
+**Total Time Spent: 4h 30m**
+
+
 
 # December 1, 2026: Minor adjustments + BOM
-<!-- fabricate:entry 4322 -->
 
 ## 2/12/2026:
 
@@ -85,8 +75,9 @@ Wrote up my BOM, most of the parts will be from LCSC but 2 important parts have 
 
 **Total time spent: 1h**
 
+
+
 # December 3, 2026: Minor updates and fixes
-<!-- fabricate:entry 4573 -->
 
 Slightly altered AMS1117-3.3 footprint to disconnect the 4th pin since the documents do not have a listed purpose for it and I figured it might be better to leave it floating.
 
@@ -101,3 +92,4 @@ Shortened the front of the pcb by a little and made it more symmetrical.
 ![](https://fabricate.hackclub-assets.com/6d5c197791843684b90002ae1249e1c7c115213161e155073ce0ccc49ab005d9/image-png/image.png)
 
 **Total time spent: 12m**
+
