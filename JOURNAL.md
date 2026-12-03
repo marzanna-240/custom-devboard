@@ -3,7 +3,7 @@ title: "Custom Devboard"
 github: "https://github.com/marzanna-240/custom-devboard"
 description: "A custom devboard using the ESP32-S3-WROOM-2 Microcontroller."
 created_at: "25/11/2026"
-total_time: "11h"
+total_time: "11h 12m"
 ---
 
 ## 26/11/2026: <Entry no.0>
@@ -17,7 +17,7 @@ So far I've got the USB receptacle, LDO regulator, LED matrix and decoupling cap
 
 **Total time spent: 2h**
 
-# November 29, 2026 (entry 2): Finished laying out the schematic
+# November 29, 2026: Finished laying out the schematic
 <!-- fabricate:entry 4229 -->
 
 ## 27/11/2026: <Entry no.1>
@@ -28,6 +28,20 @@ I had to create new footprints for the ESP32 and CP2102 since the ones I was usi
 ![](https://fabricate.hackclub-assets.com/6504f8600b5e8a66cf5df90bd18721caf98dabe6c044838d280caae2af1b7bbc/image-png/image.png)
 
 **Total time spent: 3h 30m**
+
+# November 29, 2026 (entry 2): started laying out the schematic
+<!-- fabricate:entry 4228 -->
+
+## 26/11/2026: <Entry no.0>
+
+First journal entry!
+I based the idea of this project off of the Arduino Uno Q, since I really liked the look of the charlieplexed LED matrix that the board uses. 
+A lot of the time spent here was doing research from the Arduino and ESP32 datasheets, since I'm still figuring out which components are needed.
+So far I've got the USB receptacle, LDO regulator, LED matrix and decoupling capacitors set up. Next I'll be figuring out the boot and reset buttons for the microcontroller since I don't really know how it works for the ESP32 yet. 
+
+![](https://fabricate.hackclub-assets.com/afbceeb56440b45354cbc3920519cd57d59b6fdb91d9bbed188734f1ec2f70bf/image-png/image.png)
+
+**Total time spent: 2h**
 
 # November 30, 2026: Updates to schematic + pcb layout
 <!-- fabricate:entry 4252 -->
@@ -52,7 +66,10 @@ Thats about it for this journal! Next I'll be working out the BOM and submitting
 
 **Total time spent: 4h 30m**
 
-## 2/12/2026: <Entry no.3>
+# December 1, 2026: Minor adjustments + BOM
+<!-- fabricate:entry 4322 -->
+
+## 2/12/2026:
 
 I noticed that I had one of the transistor pins for the auto program circuit set to the wrong net, so I changed the net and routed it up correctly.
 
@@ -67,3 +84,20 @@ Wrote up my BOM, most of the parts will be from LCSC but 2 important parts have 
 ![](https://fabricate.hackclub-assets.com/0bc993a4fa038a5c413cc7909a9683b1d77e4852484e85b44c9e9ab410d6d43d/image-png/image.png)
 
 **Total time spent: 1h**
+
+# December 3, 2026: Minor updates and fixes
+<!-- fabricate:entry 4573 -->
+
+Slightly altered AMS1117-3.3 footprint to disconnect the 4th pin since the documents do not have a listed purpose for it and I figured it might be better to leave it floating.
+
+![](https://fabricate.hackclub-assets.com/cff47d234b86d718839a7db50f0af21b4043376805497ecc38f30700d592bfd5/image-png/image.png)
+
+Removed the 3v3 plane since I realised that it was unnecessary and just complicated things.
+
+![](https://fabricate.hackclub-assets.com/56225b83bb810674f3c5ac3efe8f1c92888d4684c1e1e3041a646e2f279bcf25/image-png/image.png)
+
+Shortened the front of the pcb by a little and made it more symmetrical.
+
+![](https://fabricate.hackclub-assets.com/6d5c197791843684b90002ae1249e1c7c115213161e155073ce0ccc49ab005d9/image-png/image.png)
+
+**Total time spent: 12m**
