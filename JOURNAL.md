@@ -54,7 +54,7 @@ Thats about it for this journal! Next I'll be working out the BOM and submitting
 
 ## 2/12/2026: <Entry no.3>
 
-I noticed that I had one of the transistor pins for the auto program circuit was set to the wrong net, so I changed the net and routed it up correctly.
+I noticed that I had one of the transistor pins for the auto program circuit set to the wrong net, so I changed the net and routed it up correctly.
 
 ![](https://fabricate.hackclub-assets.com/5dd2a33426e8ed6b965105039d3dec5d961711678e2c5ed7c2ee62afa79e62ed/image-png/image.png)
 
