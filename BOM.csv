@@ -1,0 +1,22 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Reference
+USB4105-GF-A,Part,1,0.80,0.80,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441?__cf_chl_tk=Ton9WBDhTx7V6ixOJmubxna9t53zwFFauOS1iPtKjN0-1796247034-1.0.1.1-b3qvt2HT7Cz7ILl6eRPKWVrcqQ9JKzXxRl6.KA07SN0,Digikey,Grant,,USB1
+CP2102N-A02-GQFN28,Part,1,5.36,5.36,https://www.digikey.com/en/products/detail/silicon-labs/CP2102N-A02-GQFN28/9863477,Digikey,Grant,,U3
+L8050QLT1G,Part,50,0.02,0.98,https://www.lcsc.com/product-detail/C49581.html,LCSC,Grant,,"Q1,Q2"
+BAT760-7,Part,1,0.38,0.38,https://www.lcsc.com/product-detail/C124187.html,LCSC,Grant,,D50
+AMS1117-3.3,Part,5,0.20,1.02,https://www.lcsc.com/product-detail/C6186.html,LCSC,Grant,,U2
+ESP32-S3-WROOM-2,Part,1,10.99,10.99,https://www.lcsc.com/product-detail/C42417293.html,LCSC,Grant,,U4
+1k Resistor,Part,5,0.10,0.52,https://www.lcsc.com/product-detail/C869709.html,LCSC,Grant,,R19
+47.5k Resistor,Part,10,0.08,0.82,https://www.lcsc.com/product-detail/C870757.html,LCSC,Grant,,R18
+22.1k Resistor,Part,5,0.09,0.46,https://www.lcsc.com/product-detail/C870557.html,LCSC,Grant,,R17
+10k Resistor,Part,10,0.05,0.52,https://www.lcsc.com/product-detail/C55191489.html,LCSC,Grant,,"R11,R12,R13,R14,R20"
+5.1k Resistor,Part,2,0.58,1.16,https://www.lcsc.com/product-detail/C844072.html,LCSC,Grant,,"R9,R10"
+330 Resistor,Part,10,0.11,1.15,https://www.lcsc.com/product-detail/C2078683.html,LCSC,Grant,,"R1,R2,R3,R4,R5,R6,R7,R8"
+Red LED,Part,50,0.02,0.90,https://www.lcsc.com/product-detail/C2984265.html,LCSC,Grant,,"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15,D16,D17,D18,D19,D20,D21,D22,D23,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D36,D37,D38,D39,D40,D41,D42,D43,D44,D45,D46,D47,D48,D49"
+10uf Capacitor,Part,5,0.11,0.54,https://www.lcsc.com/product-detail/C33546013.html,LCSC,Grant,,"C5,C8"
+0.1uf Capacitor,Part,10,0.03,0.33,https://www.lcsc.com/product-detail/C359189.html,LCSC,Grant,,"C4,C6,C7,C10"
+1uf Capactior,Part,10,0.04,0.41,https://www.lcsc.com/product-detail/C28322.html,LCSC,Grant,,"C1,C2,C3,C9"
+HX 3x4x2-2P-1.6N-04,Part,20,0.03,0.58,https://www.lcsc.com/product-detail/C55073343.html,LCSC,Grant,,"BOOT1,RESET1"
+Soldering hotplate,Part,1,,21.39,https://www.aliexpress.com/item/1005010119935852.html?spm=a2g0o.detail.pcDetailTopMoreOtherSeller.4.7502h6kVh6kV3W&gps-id=pcDetailTopMoreOtherSeller&scm=1007.40050.354490.0&scm_id=1007.40050.354490.0&scm-url=1007.40050.354490.0&pvid=d608a39a-dbef-4ff2-9c6f-bce084ccad98&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3Ad608a39a-dbef-4ff2-9c6f-bce084ccad98%2Ctpp_buckets%3A668%232846%238109%231935&pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21NZD%2134.49%2134.49%21%21%21121.87%21121.87%21%402101ca9517963300218971623e0f72%2112000051211391735%21rec%21NZ%217451451349%21XZ%211%210%21n_tag%3A-29911%3Bd%3Ab1dbaa98%3Bm03_new_user%3A-29895&utparam-url=scene%3ApcDetailTopMoreOtherSeller%7Cquery_from%3A%7Cx_object_id%3A1005010119935852%7C_p_origin_prod%3A,Aliexpress,Grant,,Soldering hotplate
+Kitboard,PCB,1,,,,,Grant,,
+Shipping Cost:,Shipping,,,14.93,,,Grant,,
+Total,,,,63.24,,,,,
