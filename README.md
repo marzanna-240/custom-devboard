@@ -2,14 +2,16 @@
 ##### An ESP-32-S3-WROOM-2 Devboard with an 8x6 Charlieplexed red LED matrix and USB-C port with UART.
 
 # Key Features
-ESP32-S3-WROOM-2 Microcontroller with onboard PCB antenna
-Charlieplexed LED matrix with 48 red LEDs
-AMS1117-3.3 Regulator for stable 3.3v power output
-Status LED for indicating when the board is powered up
-USB-C receptacle for programming and powering
-32 GPIO pins
-Bluetooth support
-Simple 2 layer PCB
+<ul>
+  <li>ESP32-S3-WROOM-2 Microcontroller with onboard PCB antenna</li>
+  <li>Charlieplexed LED matrix with 48 red LEDs</li>
+  <li>AMS1117-3.3 Regulator for stable 3.3v power output</li>
+  <li>Status LED for indicating when the board is powered up</li>
+  <li>USB-C receptacle for programming and powering</li>
+  <li>32 GPIO pins</li>
+  <li>Bluetooth support</li>
+  <li>Simple 2 layer PCB</li>
+</ul>
 
 # Schematic
 Designed in KICAD over the course of around a week, this is my first hackclub project and my first time designing anything with an ESP-32.
